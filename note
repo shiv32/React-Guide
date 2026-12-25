@@ -1,0 +1,37 @@
+
+---------------------------------------------------
+Run React 
+
+cd student-management-project/react
+
+Install dependencies:
+
+	npm install
+
+Start React:
+
+	npm run dev
+
+You should see something similar to:
+
+VITE ready
+
+Local: http://localhost:5173/
+
+-----------------------------------------------
+troubleshoot:
+
+esbuild install script warning
+
+	npm install-scripts ls
+
+If esbuild is listed and you trust the package, approve it:
+
+	npm install-scripts approve esbuild
+
+	npm rebuild esbuild
+
+Then restart:
+
+	npm run dev
+--------------------------------------------------
