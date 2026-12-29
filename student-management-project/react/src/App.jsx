@@ -1,13 +1,16 @@
 import React, { useState } from "react";
 
 export default function App() {
+
   const [name, setName] = useState("");
   const [students, setStudents] = useState([]);
 
   function addStudent(event) {
+    
     event.preventDefault();
 
     const trimmedName = name.trim();
+
     if (!trimmedName) return;
 
     setStudents((currentStudents) => [...currentStudents, trimmedName]);
